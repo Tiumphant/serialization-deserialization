@@ -1,0 +1,69 @@
+# =========================
+# Build directories
+# =========================
+build/
+cmake-build-*/
+out/
+
+# =========================
+# CMake generated files
+# =========================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+
+# =========================
+# Object and binary files
+# =========================
+*.o
+*.obj
+*.so
+*.a
+*.out
+*.exe
+*.dll
+
+# =========================
+# Test binaries
+# =========================
+test_*
+*_test
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Editor files
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Coverage files
+# =========================
+*.gcda
+*.gcno
+*.gcov
+coverage/
+
+# =========================
+# Temp
+# =========================
+tmp/
+temp/
+
